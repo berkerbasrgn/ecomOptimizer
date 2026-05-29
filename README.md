@@ -1,4 +1,4 @@
-# Python Boilerplate
+# DeCom
 
 ![PyPI version](https://img.shields.io/pypi/v/Python-Boilerplate.svg)
 
